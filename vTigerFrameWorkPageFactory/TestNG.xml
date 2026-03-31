@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="initPages">
+  <test name="mytest">
+    <groups>
+    <run>
+<!--    <include name="smoke"></include>
+-->    </run>
+    </groups>
+  <!-- <packages>
+   <package name="testScript"></package>
+   </packages>-->
+   <classes>
+   <class name="testScript.TestNG"></class>
+   </classes>
+  </test>
+</suite>
